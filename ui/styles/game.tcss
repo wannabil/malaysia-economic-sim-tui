@@ -1,0 +1,297 @@
+/* Malaysia Economic Sim TUI -- Dark theme with Malaysian flag accents */
+
+Screen {
+    background: $surface;
+}
+
+/* ── Main Menu ───────────────────────────────────────────── */
+
+#menu-container {
+    width: 70;
+    height: auto;
+    padding: 1 2;
+    margin: 1 0;
+}
+
+#title-art {
+    text-align: center;
+    width: 100%;
+}
+
+#subtitle {
+    text-align: center;
+    width: 100%;
+    margin: 0 0 1 0;
+}
+
+#mode-buttons {
+    width: 100%;
+    height: auto;
+    padding: 0 2;
+}
+
+#mode-buttons Button {
+    width: 100%;
+    margin: 0 0 0 0;
+}
+
+.mode-desc {
+    margin: 0 0 1 2;
+}
+
+#bottom-buttons {
+    width: 100%;
+    height: auto;
+    align: center middle;
+    margin: 1 0 0 0;
+}
+
+#bottom-buttons Button {
+    margin: 0 1;
+}
+
+/* ── Dashboard ───────────────────────────────────────────── */
+
+#dashboard-root {
+    width: 100%;
+    height: 100%;
+}
+
+#main-layout {
+    width: 100%;
+    height: 1fr;
+}
+
+#left-panel {
+    width: 36;
+    height: 100%;
+    border-right: solid $primary-background;
+    padding: 0 1;
+    overflow-y: auto;
+}
+
+#center-panel {
+    width: 1fr;
+    height: 100%;
+    padding: 0 1;
+    overflow-y: auto;
+}
+
+#right-panel {
+    width: 34;
+    height: 100%;
+    border-left: solid $primary-background;
+    padding: 0 1;
+    overflow-y: auto;
+}
+
+#bottom-bar {
+    height: auto;
+    max-height: 12;
+    width: 100%;
+    border-top: solid $primary-background;
+    dock: bottom;
+}
+
+#action-buttons {
+    height: 3;
+    width: 100%;
+    align: center middle;
+    padding: 0 1;
+}
+
+#action-buttons Button {
+    margin: 0 1;
+}
+
+#date-display {
+    height: 1;
+    width: 100%;
+    padding: 0;
+    margin: 0 0 1 0;
+}
+
+#macro-indicators {
+    height: auto;
+    width: 100%;
+}
+
+#sentiment-display {
+    height: auto;
+    width: 100%;
+    margin: 1 0 0 0;
+}
+
+#mode-panel {
+    height: auto;
+    width: 100%;
+}
+
+#active-events {
+    height: auto;
+    width: 100%;
+    margin: 1 0 0 0;
+}
+
+/* ── Policy Screen ───────────────────────────────────────── */
+
+#policy-container {
+    width: 80;
+    max-width: 90%;
+    height: auto;
+    max-height: 85%;
+    background: $surface;
+    border: thick $primary;
+    padding: 1 2;
+    overflow-y: auto;
+}
+
+.policy-card {
+    width: 100%;
+    height: auto;
+    margin: 0 0 1 0;
+    padding: 0 1;
+    border: solid $primary-background;
+}
+
+.policy-options {
+    height: 3;
+    width: 100%;
+    margin: 0 0 0 0;
+}
+
+.policy-btn {
+    margin: 0 1 0 0;
+}
+
+.policy-detail {
+    height: auto;
+    margin: 0 0 0 1;
+}
+
+/* ── Event Screen ────────────────────────────────────────── */
+
+#event-container {
+    width: 70;
+    max-width: 85%;
+    height: auto;
+    max-height: 80%;
+    background: $surface;
+    border: thick $error;
+    padding: 2 3;
+    overflow-y: auto;
+}
+
+#event-choices {
+    height: auto;
+    width: 100%;
+    margin: 1 0;
+}
+
+#event-choices Button {
+    margin: 0 1 0 0;
+}
+
+/* ── Tycoon / Citizen Screens ────────────────────────────── */
+
+#tycoon-setup, #citizen-setup {
+    width: 60;
+    height: auto;
+    padding: 2 4;
+    margin: 2 0;
+}
+
+#tycoon-setup Select, #citizen-setup Select {
+    width: 100%;
+    margin: 0 0 1 0;
+}
+
+#tycoon-setup Input, #citizen-setup Input {
+    width: 100%;
+    margin: 0 0 1 0;
+}
+
+#tycoon-actions, #citizen-actions {
+    width: 70;
+    max-width: 85%;
+    height: auto;
+    max-height: 85%;
+    background: $surface;
+    border: thick $warning;
+    padding: 1 2;
+    overflow-y: auto;
+}
+
+.biz-actions {
+    height: 3;
+    width: 100%;
+    margin: 0 0 1 0;
+}
+
+.biz-actions Button {
+    margin: 0 1 0 0;
+}
+
+.citizen-action-list {
+    height: auto;
+    width: 100%;
+}
+
+.citizen-action-list Button {
+    width: 100%;
+    margin: 0 0 0 0;
+}
+
+/* ── Summary Screen ──────────────────────────────────────── */
+
+#summary-container {
+    width: 60;
+    max-width: 85%;
+    height: auto;
+    max-height: 85%;
+    background: $surface;
+    border: thick $success;
+    padding: 2 3;
+    overflow-y: auto;
+}
+
+/* ── Game Over ───────────────────────────────────────────── */
+
+#gameover-container {
+    width: 60;
+    height: auto;
+    padding: 2 4;
+    margin: 2 0;
+}
+
+#gameover-header {
+    text-align: center;
+    width: 100%;
+}
+
+#gameover-container Button {
+    width: 100%;
+    margin: 0 0 1 0;
+}
+
+/* ── New Business Modal ──────────────────────────────────── */
+
+#new-biz {
+    width: 55;
+    max-width: 80%;
+    height: auto;
+    max-height: 70%;
+    background: $surface;
+    border: thick $warning;
+    padding: 1 2;
+}
+
+#new-biz Select {
+    width: 100%;
+    margin: 0 0 1 0;
+}
+
+#new-biz Input {
+    width: 100%;
+    margin: 0 0 1 0;
+}
